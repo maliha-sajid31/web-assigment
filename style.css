@@ -1,0 +1,45 @@
+
+p {
+    color: #444;       
+    font-size: 16px;   
+}
+
+#main-header {
+    background-color: #004a99; 
+    color: white;            
+    text-align: center;
+    padding: 10px;
+}
+
+.info-section {
+    border: 2px solid #333;   
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #f9f9f9;
+}
+
+
+h2, h3 {
+    color: #d32f2f;
+    font-family: Arial;
+}
+
+
+a {
+    color: blue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: orange;    
+    text-decoration: underline;
+}
+
+
+img {
+    border: 5px solid #004a99;
+    display: block;
+    margin: 10px 0;
+    border-radius: 15px;
+}
